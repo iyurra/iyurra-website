@@ -548,11 +548,12 @@ nav a:hover::after{
 .product-buttons{
     margin-top:auto;
     display:flex;
+    flex-wrap:wrap;
     gap:10px;
 }
 
 .product-btn{
-    flex:1;
+    flex:1 1 90px;
     display:inline-flex;
     align-items:center;
     justify-content:center;
@@ -602,6 +603,19 @@ nav a:hover::after{
     .flipkart-btn:hover{
         background:#1F5FCC;
         border-color:#1F5FCC;
+    }
+}
+
+.meesho-btn{
+    background:#F43397;
+    border-color:#F43397;
+    color:#fff;
+}
+
+@media (hover:hover) and (pointer:fine){
+    .meesho-btn:hover{
+        background:#D81B7F;
+        border-color:#D81B7F;
     }
 }
 

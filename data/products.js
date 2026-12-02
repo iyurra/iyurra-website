@@ -58,7 +58,9 @@ const products = {
 
         amazon:"https://amzn.in/d/00yH99qz",
 
-        flipkart:"https://dl.flipkart.com/dl/iyurra-kids-friendly-health-mix-powder-500-g/p/itmbeb5637a52f15?pid=RYMHZHB44Z34SBPY&_refId=&_appId=CL"
+        flipkart:"https://dl.flipkart.com/dl/iyurra-kids-friendly-health-mix-powder-500-g/p/itmbeb5637a52f15?pid=RYMHZHB44Z34SBPY&_refId=&_appId=CL",
+
+        meesho:"https://www.meesho.com/iyurra-kids-health-mix-powder/p/jcaq57"
 
     },
 
@@ -120,7 +122,9 @@ const products = {
 
         amazon:"https://amzn.in/d/00lrYNPd",
 
-        flipkart:"https://dl.flipkart.com/dl/iyurra-general-health-mix-powder-500-g/p/itmcd481ab065fc2?pid=RYMHZEFGP68ZSYKF&lid=LSTRYMHZEFGP68ZSYKFMRKYDB&marketplace=FLIPKART&_refId=&_appId=CL"
+        flipkart:"https://dl.flipkart.com/dl/iyurra-general-health-mix-powder-500-g/p/itmcd481ab065fc2?pid=RYMHZEFGP68ZSYKF&lid=LSTRYMHZEFGP68ZSYKFMRKYDB&marketplace=FLIPKART&_refId=&_appId=CL",
+
+        meesho:"https://www.meesho.com/iyurra-general-health-mix-powder/p/jcaonl"
 
     },
 
@@ -182,7 +186,9 @@ const products = {
 
         amazon:"https://amzn.in/d/021uJNV4",
 
-        flipkart:"https://dl.flipkart.com/dl/iyurra-diabetic-friendly-health-mix-powder-500-g/p/itmad1262c2bffaa?pid=RYMHZHBQ7AGHYYYQ&lid=LSTRYMHZHBQ7AGHYYYQEQCBSJ&marketplace=FLIPKART&_refId=&_appId=CL"
+        flipkart:"https://dl.flipkart.com/dl/iyurra-diabetic-friendly-health-mix-powder-500-g/p/itmad1262c2bffaa?pid=RYMHZHBQ7AGHYYYQ&lid=LSTRYMHZHBQ7AGHYYYQEQCBSJ&marketplace=FLIPKART&_refId=&_appId=CL",
+
+        meesho:"https://www.meesho.com/iyurra-diabetic-friendly-health-mix-powder/p/jcaw8l"
 
     },
 
@@ -237,7 +243,9 @@ const products = {
 
         amazon:"https://amzn.in/d/06YBeuLP",
 
-        flipkart:"https://www.flipkart.com/iyurra-cold-pressed-coconut-oil/p/itm0bbb771b5031c?pid=EDOHSGYFEEZUKZSZ"
+        flipkart:"https://www.flipkart.com/iyurra-cold-pressed-coconut-oil/p/itm0bbb771b5031c?pid=EDOHSGYFEEZUKZSZ",
+
+        meesho:"https://www.meesho.com/cold-pressed-coconut-oil/p/jcays4"
 
     },
 
@@ -292,7 +300,9 @@ const products = {
 
         amazon:"https://amzn.in/d/0gHRAJdo",
 
-        flipkart:"https://www.flipkart.com/iyurra-cold-pressed-sesame-oil/p/itm8f248ad9105a6?pid=EDOHSSHJ7HH4CPHC"
+        flipkart:"https://www.flipkart.com/iyurra-cold-pressed-sesame-oil/p/itm8f248ad9105a6?pid=EDOHSSHJ7HH4CPHC",
+
+        meesho:"https://www.meesho.com/cold-pressed-sesame-oil/p/jcb1r7"
 
     },
 
@@ -347,7 +357,9 @@ const products = {
 
         amazon:"https://amzn.in/d/06auFZA8",
 
-        flipkart:"https://www.flipkart.com/iyurra-cold-pressed-groundnut-oil/p/itmc852fbaf7b2b1?pid=EDOHSSH2ZNS6ZVWY"
+        flipkart:"https://www.flipkart.com/iyurra-cold-pressed-groundnut-oil/p/itmc852fbaf7b2b1?pid=EDOHSSH2ZNS6ZVWY",
+
+        meesho:"https://www.meesho.com/cold-pressed-groundnut-oil/p/jcb0vd"
 
     },
 
@@ -408,7 +420,9 @@ const products = {
 
         amazon:"https://amzn.in/d/0hK5Hhfw",
 
-        flipkart:"https://www.flipkart.com/iyurra-traditional-idly-powder-200-g/p/itm5dc8d1a152d27?pid=RYMHSG9YHHBFQB6C"
+        flipkart:"https://www.flipkart.com/iyurra-traditional-idly-powder-200-g/p/itm5dc8d1a152d27?pid=RYMHSG9YHHBFQB6C",
+
+        meesho:"https://www.meesho.com/traditional-idly-powder/p/jccbm9"
 
     },
 
@@ -469,7 +483,9 @@ const products = {
 
         amazon:"https://amzn.in/d/03XnTacA",
 
-        flipkart:"https://www.flipkart.com/iyurra-traditional-curry-leaf-podi-200-g/p/itm5fbf841f6e91a?pid=RYMHSFZ2JGBAHJ6H"
+        flipkart:"https://www.flipkart.com/iyurra-traditional-curry-leaf-podi-200-g/p/itm5fbf841f6e91a?pid=RYMHSFZ2JGBAHJ6H",
+
+        meesho:"https://www.meesho.com/traditional-curry-leaf-podi/p/jccbje"
 
     },
 
@@ -529,7 +545,9 @@ const products = {
 
         amazon:"https://amzn.in/d/0hMi8Eo3",
 
-        flipkart:"https://www.flipkart.com/iyurra-traditional-groundnut-podi-200-g/p/itm8146a3f680254?pid=RYMHSGYFMGX5JAG4"
+        flipkart:"https://www.flipkart.com/iyurra-traditional-groundnut-podi-200-g/p/itm8146a3f680254?pid=RYMHSGYFMGX5JAG4",
+
+        meesho:"https://www.meesho.com/traditional-groundnut-podi/p/jccbo6"
 
     },
 
@@ -589,7 +607,9 @@ const products = {
 
         amazon:"https://amzn.in/d/0gVTfa3Q",
 
-        flipkart:"https://www.flipkart.com/iyurra-traditional-kollu-podi-200-g/p/itm9db5bd31a59f2?pid=RYMHSG99QUMGU2CM"
+        flipkart:"https://www.flipkart.com/iyurra-traditional-kollu-podi-200-g/p/itm9db5bd31a59f2?pid=RYMHSG99QUMGU2CM",
+
+        meesho:"https://www.meesho.com/traditional-kollu-podi/p/jccbrt"
 
     },
 
@@ -650,7 +670,9 @@ const products = {
 
         amazon:"https://amzn.in/d/0hGHA6HS",
 
-        flipkart:"https://www.flipkart.com/iyurra-traditional-andhra-paruppu-podi-200-g/p/itmeb5c866a75c85?pid=RYMHSGXHHSC9ZYCH"
+        flipkart:"https://www.flipkart.com/iyurra-traditional-andhra-paruppu-podi-200-g/p/itmeb5c866a75c85?pid=RYMHSGXHHSC9ZYCH",
+
+        meesho:"https://www.meesho.com/traditional-andhra-paruppu-podi/p/jccbwf"
 
     },
 
@@ -711,7 +733,9 @@ const products = {
 
         amazon:"https://amzn.in/d/0bk7Zy1U",
 
-        flipkart:"https://www.flipkart.com/iyurra-karuppu-kavuni-weight-loss-powder-400-g/p/itmaea79142792a9?pid=RYMHSGYMKCNQG8BZ"
+        flipkart:"https://www.flipkart.com/iyurra-karuppu-kavuni-weight-loss-powder-400-g/p/itmaea79142792a9?pid=RYMHSGYMKCNQG8BZ",
+
+        meesho:"https://www.meesho.com/karuppu-kavuni-powder/p/jccc6h"
 
     }
 
